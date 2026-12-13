@@ -1,4 +1,5 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: https://chepinazos.github.io/FEMINIST-WRAPPED-/sitemap.xml
+Sitemap: https://chepinazos.github.io/feminist-wrapped-/sitemap.xml
